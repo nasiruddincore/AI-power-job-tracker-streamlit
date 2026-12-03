@@ -1,0 +1,1 @@
+"""Job Application Tracker Streamlit application package."""

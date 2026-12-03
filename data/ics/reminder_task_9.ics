@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Job Application Tracker//Streamlit//EN
+BEGIN:VEVENT
+UID:task-9@jobtracker.local
+DTSTAMP:20261203T135536Z
+DTSTART:20261205T130643Z
+DTEND:20261205T133643Z
+SUMMARY:Reminder: Prepare UI architecture & state management walkthrough (Full-Stack & UI Engineer)
+DESCRIPTION:Company: Figma | Stage: TECH
+END:VEVENT
+END:VCALENDAR
